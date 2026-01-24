@@ -1,0 +1,40 @@
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+# Virtual Environment
+venv/
+.env
+
+# Data files
+*.npy
+*.npz
+*.csv
+*.xlsx
+*.json
+*.pkl
+*.h5
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.history/
