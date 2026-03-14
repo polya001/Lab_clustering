@@ -1,17 +1,21 @@
-# Data Processing Pipeline
+## HH Salary Prediction with Neural Network & MLflow
 
-Пайплайн обработки данных из файла hh.csv с использованием паттерна "Цепочка ответственности"
-
-## Описание
-Проект преобразует CSV файл с данными hh.ru в .npy файлы, готовые для машинного обучения.
-
+Проект предсказания зарплат по данным hh.ru с использованием полносвязной нейросети (FCN) и трекингом экспериментов в MLflow.
 
 ## Установка зависимостей
-```
+```bash
 pip install -r requirements.txt
 ```
 
-## Запуск
+## Обучение модели
+```bash
+cd regression
+python train_nn.py --x-data ../x_data.npy --y-data ../y_data.npy --fio your_lastname_firstname --epochs 50 --batch-size 128
 ```
-python app.py путь/к/hh.csv
-```
+Параметр `--fio` (латиница) формирует имя модели в MLflow: `<fio>_FCN`.  
+Все эксперименты логируются на сервер `http://kamnsv.com:55000/` в эксперимент **LIne Regression HH**.
+
+
+
+
+
